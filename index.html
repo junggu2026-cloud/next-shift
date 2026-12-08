@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2eee4">
+  <meta name="description" content="두 사람이 서로 다른 정보를 보고 인수인계를 실습하는 브라우저 게임입니다.">
+  <title>다음 교대 — Next Shift</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="cases.js" defer></script>
+  <script src="engine.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="identity">
+        <span class="site-mark" aria-hidden="true"><b></b><b></b><b></b></span>
+        <div>
+          <span id="brand-title">다음 교대</span>
+          <span id="brand-subtitle">NEXT SHIFT</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="restart" class="button secondary small" type="button" data-action="restart" hidden>새 실습</button>
+        <div class="language" role="group" aria-label="언어">
+          <button id="language-ko" type="button" data-action="language" data-value="ko" lang="ko" aria-label="한국어" aria-pressed="true">한국어</button>
+          <button id="language-en" type="button" data-action="language" data-value="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <noscript>실습을 시작하려면 이 브라우저에서 JavaScript를 켜 주세요. Enable JavaScript to run the exercise.</noscript>
+    <div id="stage"></div>
+  </main>
+  <footer class="site-footer">
+    <span class="credit">HODEX</span>
+    <span id="footer-note">교육용 가상 상황 · 실제 작업은 현장 절차에 따릅니다.</span>
+  </footer>
+</body>
+</html>
